@@ -2,7 +2,7 @@ i dont feel like making this cute , sign my atabook or something
 <br> 
 i am not good at convos and will leave if i get anxious dont take it personally
 <br>
-i swear to god if you are under 16 and interact with me i will fucking get you (block you everywhere)
+i swear to god if you are under 16 and interact with me i will fucking get you (block you everywhere , im tired of having this boundary broken)
 <br>
 i am a system most of my ponies are alters in my system do not be weird to my fictives i will not hesitate to block you
 <br>
